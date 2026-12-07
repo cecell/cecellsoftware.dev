@@ -1,0 +1,20 @@
+title: Cecell Software
+description: Documentation for Cecell Software's modding tools.
+url: "https://cecellsoftware.dev"
+baseurl: ""
+permalink: pretty
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+aux_links:
+  "GitHub": "https://github.com/cecell"
+footer_content: "None of our apps collect any information. See the <a href=\"/privacy/\">privacy policy</a>."
+exclude:
+  - LICENSE
+  - README.md
