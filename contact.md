@@ -6,4 +6,4 @@ permalink: /contact/
 
 # Contact
 
-![Contact details](/assets/contact.png)
+![Contact details](/assets/contact.png){: width="460" }
