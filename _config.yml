@@ -14,7 +14,6 @@ back_to_top: true
 back_to_top_text: "Back to top"
 aux_links:
   "GitHub": "https://github.com/cecell"
-footer_content: "None of our apps collect any information. See the <a href=\"/privacy/\">privacy policy</a>."
 exclude:
   - LICENSE
   - README.md

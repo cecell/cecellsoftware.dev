@@ -1,7 +1,7 @@
 ---
 title: Bethesda Asset Metadata
-parent: Apps
-nav_order: 8
+parent: Other Apps
+nav_order: 4
 ---
 
 # Bethesda Asset Metadata

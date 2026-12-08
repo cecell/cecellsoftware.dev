@@ -1,10 +1,10 @@
 ---
-title: Apps
-nav_order: 2
+title: Other Apps
+nav_order: 3
 has_children: true
 permalink: /apps/
 ---
 
-# Apps
+# Other Apps
 
 Documentation for each app. Choose one from the menu.

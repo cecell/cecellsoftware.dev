@@ -1,7 +1,7 @@
 ---
 title: WHAM Asset Manager
-parent: Apps
-nav_order: 2
+parent: Other Apps
+nav_order: 1
 ---
 
 # WHAM Asset Manager

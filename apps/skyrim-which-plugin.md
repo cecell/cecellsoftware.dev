@@ -1,7 +1,7 @@
 ---
 title: Which Plugin
-parent: Apps
-nav_order: 3
+parent: Other Apps
+nav_order: 2
 ---
 
 # Which Plugin

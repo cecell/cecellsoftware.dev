@@ -1,10 +1,10 @@
 ---
-title: Skyrim Query Engine
-parent: Apps
-nav_order: 1
+title: Skyrim Query Engine (SkQE)
+parent: xQE
+nav_order: 2
 ---
 
-# Skyrim Query Engine
+# Skyrim Query Engine (SkQE)
 
 [Source code and downloads on GitHub](https://github.com/cecell/skyrim-query-engine){: .btn }
 

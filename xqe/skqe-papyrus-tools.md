@@ -1,10 +1,10 @@
 ---
-title: skqe Papyrus Tools
-parent: Apps
-nav_order: 4
+title: SkQE Papyrus Tools
+parent: xQE
+nav_order: 3
 ---
 
-# skqe Papyrus Tools
+# SkQE Papyrus Tools
 
 [Source code and downloads on GitHub](https://github.com/cecell/skqe-papyrus-tools){: .btn }
 

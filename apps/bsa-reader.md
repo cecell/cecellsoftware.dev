@@ -1,7 +1,7 @@
 ---
 title: BSA Reader
-parent: Apps
-nav_order: 7
+parent: Other Apps
+nav_order: 3
 ---
 
 # BSA Reader

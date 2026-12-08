@@ -1,7 +1,7 @@
 ---
 title: xQE FOMOD Tool
-parent: Apps
-nav_order: 5
+parent: xQE
+nav_order: 1
 ---
 
 # xQE FOMOD Tool

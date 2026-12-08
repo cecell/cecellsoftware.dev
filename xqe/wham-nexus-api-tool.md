@@ -1,10 +1,10 @@
 ---
-title: Nexus API Tool
-parent: Apps
-nav_order: 6
+title: WHAM Nexus API Tool
+parent: xQE
+nav_order: 4
 ---
 
-# Nexus API Tool
+# WHAM Nexus API Tool
 
 [Source code and downloads on GitHub](https://github.com/cecell/wham-nexus-api-tool){: .btn }
 
